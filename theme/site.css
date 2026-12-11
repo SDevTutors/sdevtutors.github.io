@@ -1,0 +1,4 @@
+main { max-width: 960px !important; }
+article h1 { font-weight: 700; margin-bottom: 1rem; }
+article h2 { font-size: 1.4rem; margin-top: 1.5rem; }
+article a { text-underline-offset: .15em; }
