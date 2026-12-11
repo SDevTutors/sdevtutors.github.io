@@ -1,0 +1,1 @@
+document.querySelectorAll('a[data-email]').forEach(a => { try { const address = atob(a.dataset.email); if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address)) return; a.href = 'mailto:' + address; a.textContent = address; } catch (_) {} });
